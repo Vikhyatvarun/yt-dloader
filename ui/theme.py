@@ -1,0 +1,22 @@
+"""Colors taken from the original YTDLoader design."""
+
+HEADER_BG = "#313131"
+INSET = "#383838"
+DIVIDER = "#DFDFDF"
+
+ACCENT = "#FF3B30"
+ACCENT_HOVER = "#D32F2F"
+BLUE = "#2979FF"
+BLUE_HOVER = "#1565C0"
+CANCEL = "#246BE6"
+CANCEL_HOVER = "#135EB4"
+PROGRESS = "#d61a1a"
+
+LINK = "#4A90E2"
+LINK_HOVER = "#357ABD"
+
+LOG_BG = "#0b0b0c"
+LOG_FG = "#dff8ff"
+
+GREY = "#4A4A4A"
+GREY_HOVER = "#5C5C5C"
